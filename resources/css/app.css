@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-zinc-950 text-zinc-100;
+    }
+}
+
+@layer components {
+    .pulse-card {
+        @apply rounded-3xl border border-zinc-800 bg-zinc-900/80 shadow-xl;
+    }
+
+    .pulse-input {
+        @apply w-full rounded-2xl border border-zinc-800 bg-zinc-950 px-4 py-3 text-sm text-zinc-100 placeholder-zinc-500 focus:border-emerald-700 focus:ring-emerald-700;
+    }
+
+    .pulse-button {
+        @apply inline-flex items-center justify-center rounded-2xl bg-emerald-700 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-600;
+    }
+
+    .pulse-button-secondary {
+        @apply inline-flex items-center justify-center rounded-2xl border border-zinc-700 bg-zinc-900 px-5 py-2.5 text-sm font-semibold text-zinc-200 transition hover:bg-zinc-800;
+    }
+
+    .pulse-link {
+        @apply text-emerald-400 transition hover:text-emerald-300;
+    }
+}
